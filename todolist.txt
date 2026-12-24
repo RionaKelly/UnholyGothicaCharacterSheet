@@ -1,0 +1,48 @@
+!CHOICE 1 (Origin
+Origin
+Origin Choices + Size
+
+!CHOICE 2 (Divine Resonance)
+Divine Resonance
+
+!CHOICE 3 (Ability Statistics Allocation)
+Ability Statistics (+ origin bonus)
+
+!CHOICE 4 (Skill Point Allocation)
+Skills
+
+!CHOICE 5 (Background)
+Language
+Equipment
+Quirks
+Perk
+
+!CHOICE 6 (Name)
+Name
+
+-----------
+Name
+Level
+Experience
+
+Origin
+Divine Resonance
+
+Abilities
+Skills
+
+Equipment
+
+Spells
+
+!BACKGROUND
+
+!PERSONAL DETAILS
+Ethnicity
+Age
+Height
+Skintone
+Hair Color and Style
+Appearance Notes
+Sexual Identity
+Personality Notes
